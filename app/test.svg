@@ -1,0 +1,45 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 200 200"
+  role="img"
+  aria-labelledby="logo-title"
+  width="200"
+  height="200"
+
+>
+  <title id="logo-title">Ankeny Backstage Company</title>
+
+  <defs>
+    <style>
+      :root { background: white}
+      .abc-logo-curtain {
+        stroke: #98002e;
+        stroke-width: 10;
+      }
+      .abc-logo-bar {
+        stroke: #c9950c;
+        stroke-width: 4;
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+  <g transform="translate(0 -1)">
+    <g class="abc-logo-curtain" transform="translate(0 0)">
+      <line x1="-5" y1="55" x2="55" y2="-5" />
+      <line x1="-5" y1="85" x2="85" y2="-5" />
+      <line  x1="-5" y1="115" x2="115" y2="-5" />
+    </g>
+
+  <text font-size="92"
+  fill="#212022"
+  font-weight="bold"
+  font-family="Arial, sans-serif"
+  line-height="1"
+  letter-spacing="-3"
+  x="100"
+  y="185"
+  text-anchor="middle"
+  >ABC</text>
+</g>
+</svg>
+

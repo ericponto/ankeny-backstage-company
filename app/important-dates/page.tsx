@@ -85,9 +85,9 @@ const events: Event[] = [
   {
     id: "spring-musical",
     category: "DRAMA",
-    title: "Spring Musical",
+    title: "Spring Musical: Freaky Friday",
     description:
-      "Another chance for students to bring a story to life on stage. Musical title to be announced!",
+      "Be careful what you wish for! One unexpected switch leads to a whole lot of surprises.",
     dates: [
       { label: "Tech week", date: "Apr 5–8, 2027", detail: "April 5–8" },
       {
