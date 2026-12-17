@@ -63,7 +63,7 @@ const events: Event[] = [
       },
       {
         label: "District",
-        date: "Jan 24, 2027",
+        date: "Jan 23, 2027",
         detail: "Hosted by Ankeny High School",
       },
       { label: "State", date: "Feb 6, 2027" },
