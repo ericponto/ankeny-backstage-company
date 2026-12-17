@@ -153,6 +153,13 @@ export default function VolunteerPage() {
                 event. If you can spare some time that day, this is a great way
                 to support our students and visiting schools.
               </p>
+              <TextLink
+                href="https://docs.google.com/forms/d/e/1FAIpQLSevtuku80b3ZUXDanA2skLkxda-qBK3qnmZcUJPghpMHDgJ3Q/viewform"
+                className="mt-5 inline-flex items-center font-semibold decoration-maroon-500"
+                tone="maroon"
+              >
+                Sign up to volunteer
+              </TextLink>
             </div>
           </div>
         </div>

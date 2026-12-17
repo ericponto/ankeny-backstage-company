@@ -6,11 +6,11 @@ import Logo from "../logo";
 import { ActionLink } from "./action-link";
 
 const banner = {
-  enabled: false,
-  message: "Tickets for Clue are on sale now!",
+  enabled: true,
+  message: "We are hosting Large Group Speech!",
   cta: {
-    text: "Get tickets",
-    url: "https://ankenydrama.ludus.com/",
+    text: "Sign up to volunteer",
+    url: "https://docs.google.com/forms/d/e/1FAIpQLSevtuku80b3ZUXDanA2skLkxda-qBK3qnmZcUJPghpMHDgJ3Q/viewform",
   },
 };
 
